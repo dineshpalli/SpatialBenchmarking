@@ -16,4 +16,4 @@ pytest==4.6.2
 pytz==2019.1
 wcwidth==0.1.7
 wrapt==1.11.1
-zipp==0.5.1
+zipp==3.19.1
